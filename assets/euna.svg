@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -1 392 92">
+<defs><g id="eu-mark" fill-rule="evenodd">
+<path d="M17 46 L17 54 C17 72 26 81 40 81 C54 81 64 73 68 61 L73 63 C68 80 54 89 36 89 C12 89 1 75 1 54 L1 17 Q1 10 -4 12 L-5 9 Q-2 4 5 4 Q14 4 16 15 Q27 1 43 1 C63 1 74 16 73 35 Q51 35 17 46 Z M17 40 Q39 32 57 30 C57 15 51 7 40 7 C27 7 17 19 17 40 Z"/>
+<path d="M80 4 H106 V59 Q106 80 122 80 Q134 80 146 66 V18 Q146 9 134 8 V4 H162 V70 Q162 80 172 79 V83 L147 89 V73 Q134 89 117 89 Q90 89 90 61 V18 Q90 9 80 8 Z"/>
+</g></defs>
+<use href="#eu-mark" fill="#292e29"/>
+<use class="turn" href="#eu-mark" transform="translate(350 90) rotate(180)" fill="#aa4736"/>
+<circle class="period" cx="373" cy="74" r="9" fill="#aa4736"/>
+</svg>
