@@ -96,20 +96,26 @@ html[lang=en] .hero h1{font-weight:400;letter-spacing:-.045em}
 @media(max-width:720px){.brand-mark{width:56px}}
 @media(max-width:380px){.brand-mark{width:48px}}
 @media(prefers-reduced-motion:no-preference){
- .hero h1{overflow:hidden;overflow:clip;padding-block:1.35em .55em;margin-block:-1.35em calc(24px - .55em)}
- .intro-mark{display:block;position:absolute;left:0;top:calc(2.22em - min(.38725em,11cqw));width:min(3.45em,98%);height:auto;overflow:visible;transform:translateY(-50%);}
+ .hero h1{overflow:hidden;overflow:clip;padding-block:1.35em .85em;margin-block:-1.35em calc(24px - .85em)}
+ html[lang=en] .intro-mark{--mark-width:2.84em}
+ .intro-mark{display:block;position:absolute;left:0;top:calc(2.22em - min(calc(var(--mark-width,3.05em) * 44 / 392),11cqw));width:min(var(--mark-width,3.05em),98%);height:auto;overflow:visible;transform:translateY(-50%);}
  .intro-mark .turn{transform-box:fill-box;transform-origin:center;--lift:sin(calc(var(--progress)*180deg));
  transform:translate(calc(183px * var(--progress)),calc((-91px + 23px * var(--lift)) * var(--lift))) rotate(calc(180deg * var(--progress)));
  animation:half-turn 1.38s cubic-bezier(.42,0,.36,1) .22s both}
  .intro-mark .period{transform-box:fill-box;transform-origin:center;animation:finish-dot .32s ease-out 1.53s both}
+ .hero .eyebrow{animation:show-label .3s ease-out 3.17s both}
  .hero h1{--wipe:1.05s cubic-bezier(.4,0,.25,1) 2.12s both}
- .hero .eyebrow{animation:show-label .3s 1.45s both}
  .intro-layer{display:block;container-type:inline-size;position:absolute;inset:0;pointer-events:none;animation:erase-logo var(--wipe)}
  .full-name{animation:reveal-name var(--wipe)}
 }
-@media(max-width:720px) and (prefers-reduced-motion:no-preference){.hero h1{margin-block:-1.35em -.55em}}
+@media(max-width:720px) and (prefers-reduced-motion:no-preference){.hero h1{margin-block:-1.35em -.85em}}
+@keyframes show-label{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
+@media(max-width:720px){
+ .hero{row-gap:19px}
+ .hero h1{align-self:start}
+}
 @property --progress{syntax:"<number>";inherits:false;initial-value:0}
-@keyframes show-label{from{opacity:0}to{opacity:1}}
+
 @keyframes half-turn{from{--progress:0}to{--progress:1}}
 @keyframes finish-dot{0%{transform:scale(0)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
 @keyframes erase-logo{
@@ -130,3 +136,8 @@ footer>a{font-size:11px}
 .beyond-note h3{word-break:keep-all;margin:15px 0 22px}
 @media(max-width:380px){.beyond-note{padding-inline:20px}}
 html[lang=ko] .beyond-note h3{font-size:clamp(22px,3vw,28px);line-height:1.35}
+
+#personal>h1,#personal>h1+p{text-align:center;word-break:keep-all}
+
+#personal>.interest-jumps{justify-content:center}
+#personal>h1{font-size:clamp(36px,12vw,64px)}
